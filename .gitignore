@@ -1,0 +1,9 @@
+qdrant_data/
+.venv/
+.env
+__pycache__/
+*.pyc
+*.log
+*.pdf
+# Streamlit cache
+.streamlit/
